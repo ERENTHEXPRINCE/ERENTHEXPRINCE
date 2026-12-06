@@ -1,42 +1,109 @@
-# 💫 About Me:
-jake@archlinux 🐧<br>-----------------<br>💻 OS         : Arch Linux + Hyprland // Windows 11<br>⚛️ Education  : Foundation in Physical Science @ UTMKL<br>🧠 Focus      : Local LLMs, RAG Systems & Dotfiles Ricing<br>⚡ Philosophy : Vibe Coding (flow state > boilerplate)<br>🚀 Status     : Turning late-night ideas into working code<br>
 
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/GzUseG7v) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Jakenath Jake) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ERENxPRINCE) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/JAKENATH SURESH ) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/ERENxPRINCE ) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@jake.npc14) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@JAKENATH A/L SURESH) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jakenath.suresh@gmail.com) 
+<div align="center">
 
-# 💻 Tech Stack:
-![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ERENTHEXPRINCE&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ERENTHEXPRINCE&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ERENTHEXPRINCE&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a025b,100:a855f7&height=220&section=header&text=YOUR_NAME&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Linux%20%E2%80%A2%20Python%20%E2%80%A2%20OSINT%20%E2%80%A2%20AI&descAlignY=60&descSize=20&animation=fadeIn" width="100%" />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ERENTHEXPRINCE&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=I+use+Arch+btw;Building+my+own+AI+assistant;Learning+Python+every+day;Hunting+for+answers+with+OSINT;Ricing+my+desktop+until+it+breaks" alt="Typing SVG" />
+</a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<br/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ERENTHEXPRINCE&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=3a025b&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=3a025b&labelColor=000000)
+![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&logo=github&color=3a025b&labelColor=000000)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=ERENTHEXPRINCE&icon=0&color=10)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `> whoami`
 
-<!--
-**ERENTHEXPRINCE/ERENTHEXPRINCE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```bash
+$ cat about_me.txt
 
-Here are some ideas to get you started:
+  name      : JAKE
+  distro    : Arch Linux (btw)
+  focus     : AI assistants, automation, OSINT tooling
+  learning  : Python, RAG, Linux internals
+  hobbies   : ricing, tinkering, breaking things then fixing them
+  status    : always compiling something
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## `> ls ~/projects`
+
+| Project | Description | Stack |
+|---|---|---|
+| 🤖 **Personal AI Assistant** | An agent that automates my daily work and tasks | `Python` `LLMs` |
+| 📚 **Personal Knowledge AI** | RAG study assistant: upload notes, ask questions, get answers | `Python` `Vector DB` `Claude` |
+| 🕵️ **OSINT Arch** | Arch-based live ISO packed with OSINT tools | `archiso` `Bash` |
+| 🎨 **Dotfiles** | Black and purple Linux setup with a custom Waybar | `Waybar` `CSS` `Hyprland` |
+
+---
+
+## `> ./skills.sh`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,bash,linux,arch,git,github,vscode,docker,sqlite,html,css&theme=dark" />
+
+</div>
+
+---
+
+## `> git log --stats`
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=a855f7&icon_color=a855f7&text_color=d4d4d8&ring_color=a855f7" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=a855f7&text_color=d4d4d8" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0d0d0d&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideLabels=d4d4d8&currStreakNum=d4d4d8&sideNums=d4d4d8&dates=71717a" />
+
+</div>
+
+---
+
+## `> cat goals.md`
+
+- [x] Switch to Arch Linux
+- [x] Build a custom Waybar
+- [ ] Ship my AI assistant
+- [ ] Release an OSINT-focused Arch ISO
+- [ ] Get comfortable writing Python without Googling every line
+
+---
+
+## `> fortune`
+
+<div align="center">
+
+```
+ ┌──────────────────────────────────────────────┐
+ │  "It works on my machine."  ~ every dev ever │
+ └──────────────────────────────────────────────┘
+```
+
+</div>
+
+---
+
+## `> contact --me`
+
+<div align="center">
+
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-3a025b?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-3a025b?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-3a025b?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-3a025b?style=for-the-badge&logo=x&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:3a025b,100:000000&height=120&section=footer" width="100%" />
+
+</div>
