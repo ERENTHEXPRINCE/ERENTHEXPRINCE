@@ -10,7 +10,7 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=3a025b&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=ERENTHEXPRINCE&label=PROFILE+VIEWS&color=3a025b&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=3a025b&labelColor=000000)
 ![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&logo=github&color=3a025b&labelColor=000000)
 
