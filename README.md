@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a025b,100:a855f7&height=220&section=header&text=YOUR_NAME&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Linux%20%E2%80%A2%20Python%20%E2%80%A2%20OSINT%20%E2%80%A2%20AI&descAlignY=60&descSize=20&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a025b,100:a855f7&height=220&section=header&text=ERENTHEXPRINCE&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Linux%20%E2%80%A2%20Python%20%E2%80%A2%20OSINT%20%E2%80%A2%20AI&descAlignY=60&descSize=20&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=I+use+Arch+btw;Building+my+own+AI+assistant;Learning+Python+every+day;Hunting+for+answers+with+OSINT;Ricing+my+desktop+until+it+breaks" alt="Typing SVG" />
